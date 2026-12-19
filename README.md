@@ -1488,6 +1488,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 
 - [TEC-IT Barcode Generator](https://barcode.tec-it.com/) — Generates barcodes and QR codes for products, URLs and inventory entirely in the browser. **Free · bulk export and API access are paid.**
 - [goQR.me](https://goqr.me/) — Free QR code generator with logos, colours and CSV batch generation. **Free · ad-supported.**
+- [QRevermore](https://qrevermore.com/) — Creates printable static QR codes from CSV files in the browser. **Free · up to 500 codes per batch, no account required.**
 - [Diffchecker](https://www.diffchecker.com/) — Compares text, PDFs, images and Excel files and highlights the differences. **Free tier · some comparison types need an account.**
 - [WinMerge](https://winmerge.org/) — Visual folder and file differ for Windows with syntax highlighting and three-way merge. **Open source · Windows only.**
 
